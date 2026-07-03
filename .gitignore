@@ -1,0 +1,18 @@
+# Python tomonidan yaratiladigan vaqtinchalik fayllar
+__pycache__/
+*.py[cod]
+
+# Virtual environment papkasi
+venv/
+env/
+.venv/
+
+# SQLite ma'lumotlar bazasi fayli
+db.sqlite3
+
+# IDE sozlamalari
+.idea/
+.vscode/
+
+# Muhit o'zgaruvchilari (maxfiy)
+.env
